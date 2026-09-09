@@ -29,4 +29,8 @@ export class JobsService {
             order: { createdAt: 'DESC' },
         });
     }
+
+    async updateStatus(id: number, status: JobStatus) {
+        await this.repo.update(id, { status });
+    }
 }

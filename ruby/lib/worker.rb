@@ -11,6 +11,8 @@ class Worker
         job = @queue.pop
         break unless job
 
+        puts "Worker processing job #{job[:job_id]}"
+
         @processor.process(
           job[:job_id],
           job[:file_name]
@@ -20,6 +22,8 @@ class Worker
   end
 
   def push(job_id, file_name)
+    puts "Worker received job #{job_id}"
+
     @queue << {
       job_id: job_id,
       file_name: file_name
