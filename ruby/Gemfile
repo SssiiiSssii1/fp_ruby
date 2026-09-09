@@ -1,0 +1,15 @@
+# frozen_string_literal: true
+
+source "https://rubygems.org"
+
+# gem "rails"
+
+gem "grpc", "~> 1.83"
+
+gem "google-protobuf", "~> 4.36"
+
+gem "pg", "~> 1.6"
+
+gem "dotenv", "~> 3.2"
+
+gem "grpc-tools", "~> 1.83"

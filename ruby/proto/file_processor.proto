@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+package fileprocessor;
+
+service FileProcessor {
+  rpc CreateJob(CreateJobRequest) returns (CreateJobResponse);
+  rpc GetJobStatus(GetJobStatusRequest) returns (JobStatusResponse);
+}
+
+message CreateJobRequest {
+  string jobId = 1;
+  string fileName = 2;
+}
+
+message CreateJobResponse {
+  string jobId = 1;
+  string status = 2;
+}
+
+message GetJobStatusRequest {
+  string jobId = 1;
+}
+
+message JobStatusResponse {
+  string jobId = 1;
+  string status = 2;
+  int32 progress = 3;
+  string result = 4;
+  string error = 5;
+}
