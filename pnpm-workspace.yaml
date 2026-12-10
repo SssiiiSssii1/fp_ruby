@@ -1,3 +1,6 @@
-allowBuilds:
+packages:
+  - '.'
+  
+  allowBuilds:
   '@apollo/protobufjs': false
   protobufjs: true
